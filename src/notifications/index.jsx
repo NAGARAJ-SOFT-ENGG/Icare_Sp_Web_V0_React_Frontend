@@ -1,0 +1,1 @@
+export { getFCMToken } from "./firebase.config";
